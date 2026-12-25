@@ -759,4 +759,3 @@ body {
   }
 }
 </style>
-</template>
