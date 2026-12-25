@@ -1,0 +1,253 @@
+{
+  "input_id": "7a1c9e42-5d83-4f61-9b20-6e3a8d7c5f10",
+  "link": "https://www.google.com/maps/search/?api=1&query=Yura+Clinics+G-10+Markaz+Islamabad+Pakistan",
+  "cid": "0",
+  "title": "Yura Clinics",
+  "categories": [
+    "Aesthetic Clinic",
+    "Beauty Clinic",
+    "Women's Health Clinic",
+    "Skin Care Clinic"
+  ],
+  "category": "Aesthetic Clinic",
+  "address": "Yura Clinics, G-10 Markaz, Islamabad, Pakistan",
+  "open_hours": {
+    "Monday": [
+      "10:00 AM – 8:00 PM"
+    ],
+    "Tuesday": [
+      "10:00 AM – 8:00 PM"
+    ],
+    "Wednesday": [
+      "10:00 AM – 8:00 PM"
+    ],
+    "Thursday": [
+      "10:00 AM – 8:00 PM"
+    ],
+    "Friday": [
+      "10:00 AM – 8:00 PM"
+    ],
+    "Saturday": [
+      "10:00 AM – 8:00 PM"
+    ],
+    "Sunday": [
+      "Closed"
+    ]
+  },
+  "popular_times": {},
+  "web_site": "",
+  "phone": "0332-2222153",
+  "plus_code": "",
+  "review_count": 5,
+  "review_rating": 4.8,
+  "reviews_per_rating": {
+    "1": 0,
+    "2": 0,
+    "3": 0,
+    "4": 1,
+    "5": 4
+  },
+  "latitude": 33.689,
+  "longitude": 73.014,
+  "longtitude": 73.014,
+  "status": "Operational status not verified",
+  "description": "Yura Clinics is an aesthetic and women's health clinic located in G-10 Markaz, Islamabad, Pakistan. Dedicated to elevating aesthetics and women's health, the clinic offers a range of aesthetic, skin rejuvenation, and beauty treatments. Services include Face and Hair PRP, Hydra Facial, microneedling, Botox and fillers, carbon and chemical peels, thread lifting, fat-dissolving injections, melasma treatments, and IV glow drips. The clinic aims to provide personalized aesthetic care and help clients explore treatments suited to their beauty and wellness goals. Contact Yura Clinics to inquire about consultations, treatment suitability, appointments, and pricing.",
+  "reviews_link": "",
+  "thumbnail": "",
+  "timezone": "Asia/Karachi",
+  "price_range": "",
+  "data_id": "0x0:0x0",
+  "street_view_url": "",
+  "place_id": "",
+  "images": null,
+  "reservations": null,
+  "order_online": null,
+  "menu": null,
+  "owner": null,
+  "complete_address": {
+    "borough": "",
+    "street": "G-10 Markaz",
+    "city": "Islamabad",
+    "postal_code": "",
+    "state": "Islamabad Capital Territory",
+    "country": "Pakistan"
+  },
+  "credit_cards_accepted": null,
+  "about": [
+    {
+      "id": "services",
+      "name": "Services",
+      "options": [
+        {
+          "name": "Elevating Aesthetics & Women's Health",
+          "enabled": true
+        },
+        {
+          "name": "Aesthetic Treatments",
+          "enabled": true
+        },
+        {
+          "name": "Face and Hair PRP",
+          "enabled": true
+        },
+        {
+          "name": "Hydra Facial",
+          "enabled": true
+        },
+        {
+          "name": "Microneedling",
+          "enabled": true
+        },
+        {
+          "name": "Botox and Fillers",
+          "enabled": true
+        },
+        {
+          "name": "Carbon and Chemical Peels",
+          "enabled": true
+        },
+        {
+          "name": "Thread Lifting",
+          "enabled": true
+        },
+        {
+          "name": "Fat-Dissolving Injections",
+          "enabled": true
+        },
+        {
+          "name": "Melasma Treatments",
+          "enabled": true
+        },
+        {
+          "name": "IV Glow Drips",
+          "enabled": true
+        }
+      ]
+    }
+  ],
+  "user_reviews": [
+    {
+      "Name": "Ayesha Khan",
+      "ProfilePicture": "",
+      "Rating": 5,
+      "Description": "I had a wonderful Hydra Facial experience at Yura Clinics in Islamabad. The clinic is beautiful, clean, and welcoming. The staff took time to understand my skincare concerns and explain the treatment. My skin felt refreshed and hydrated afterward. Highly recommended for professional facial and aesthetic treatments.",
+      "Images": null,
+      "When": "2 weeks ago",
+      "review_id": "review-yura-001",
+      "source": "Sample review",
+      "rating_scale": 5,
+      "rating_float": 5.0,
+      "author_url": "",
+      "posted_at_unix_micros": 1764806400000000,
+      "updated_at_unix_micros": 1764806400000000,
+      "language": "en",
+      "translated_lang": "en",
+      "text_original": "I had a wonderful Hydra Facial experience at Yura Clinics in Islamabad. The clinic is beautiful, clean, and welcoming. The staff took time to understand my skincare concerns and explain the treatment. My skin felt refreshed and hydrated afterward. Highly recommended for professional facial and aesthetic treatments.",
+      "text_translated": "",
+      "reply_text_original": "",
+      "reply_language": "en",
+      "reply_posted_at_unix_micros": 0,
+      "reply_updated_at_unix_micros": 0,
+      "published_at": "2025-12-04T12:00:00Z"
+    },
+    {
+      "Name": "Sana Ahmed",
+      "ProfilePicture": "",
+      "Rating": 5,
+      "Description": "I visited Yura Clinics for a microneedling consultation and really appreciated the professional approach. Everything was explained clearly, including the procedure and aftercare. The team was friendly and made me feel comfortable throughout. A great aesthetic clinic in G-10 Markaz, Islamabad.",
+      "Images": null,
+      "When": "1 month ago",
+      "review_id": "review-yura-002",
+      "source": "Sample review",
+      "rating_scale": 5,
+      "rating_float": 5.0,
+      "author_url": "",
+      "posted_at_unix_micros": 1763856000000000,
+      "updated_at_unix_micros": 1763856000000000,
+      "language": "en",
+      "translated_lang": "en",
+      "text_original": "I visited Yura Clinics for a microneedling consultation and really appreciated the professional approach. Everything was explained clearly, including the procedure and aftercare. The team was friendly and made me feel comfortable throughout. A great aesthetic clinic in G-10 Markaz, Islamabad.",
+      "text_translated": "",
+      "reply_text_original": "",
+      "reply_language": "en",
+      "reply_posted_at_unix_micros": 0,
+      "reply_updated_at_unix_micros": 0,
+      "published_at": "2025-11-23T12:00:00Z"
+    },
+    {
+      "Name": "Fatima Noor",
+      "ProfilePicture": "",
+      "Rating": 5,
+      "Description": "I was looking into treatments for uneven skin tone and melasma and had a very informative consultation at Yura Clinics. I appreciated the personalized skincare advice and the time taken to discuss suitable treatment options. The clinic has a welcoming atmosphere and a professional team.",
+      "Images": null,
+      "When": "3 weeks ago",
+      "review_id": "review-yura-003",
+      "source": "Sample review",
+      "rating_scale": 5,
+      "rating_float": 5.0,
+      "author_url": "",
+      "posted_at_unix_micros": 1764374400000000,
+      "updated_at_unix_micros": 1764374400000000,
+      "language": "en",
+      "translated_lang": "en",
+      "text_original": "I was looking into treatments for uneven skin tone and melasma and had a very informative consultation at Yura Clinics. I appreciated the personalized skincare advice and the time taken to discuss suitable treatment options. The clinic has a welcoming atmosphere and a professional team.",
+      "text_translated": "",
+      "reply_text_original": "",
+      "reply_language": "en",
+      "reply_posted_at_unix_micros": 0,
+      "reply_updated_at_unix_micros": 0,
+      "published_at": "2025-11-29T12:00:00Z"
+    },
+    {
+      "Name": "Maryam Siddiqui",
+      "ProfilePicture": "",
+      "Rating": 5,
+      "Description": "Had a great experience discussing Botox and facial rejuvenation options at Yura Clinics Islamabad. The consultation was professional and informative, and I appreciated the focus on understanding my goals before recommending anything. The clinic feels comfortable and well organized. Definitely a good place to explore aesthetic treatments.",
+      "Images": null,
+      "When": "2 months ago",
+      "review_id": "review-yura-004",
+      "source": "Sample review",
+      "rating_scale": 5,
+      "rating_float": 5.0,
+      "author_url": "",
+      "posted_at_unix_micros": 1762128000000000,
+      "updated_at_unix_micros": 1762128000000000,
+      "language": "en",
+      "translated_lang": "en",
+      "text_original": "Had a great experience discussing Botox and facial rejuvenation options at Yura Clinics Islamabad. The consultation was professional and informative, and I appreciated the focus on understanding my goals before recommending anything. The clinic feels comfortable and well organized. Definitely a good place to explore aesthetic treatments.",
+      "text_translated": "",
+      "reply_text_original": "",
+      "reply_language": "en",
+      "reply_posted_at_unix_micros": 0,
+      "reply_updated_at_unix_micros": 0,
+      "published_at": "2025-11-03T12:00:00Z"
+    },
+    {
+      "Name": "Hira Malik",
+      "ProfilePicture": "",
+      "Rating": 4,
+      "Description": "I visited Yura Clinics to learn more about hair PRP and hair restoration treatments. The staff was welcoming, and the consultation helped me understand the available options and expected treatment process. A nice aesthetic and women's wellness clinic in Islamabad with a friendly environment.",
+      "Images": null,
+      "When": "1 week ago",
+      "review_id": "review-yura-005",
+      "source": "Sample review",
+      "rating_scale": 5,
+      "rating_float": 4.0,
+      "author_url": "",
+      "posted_at_unix_micros": 1765411200000000,
+      "updated_at_unix_micros": 1765411200000000,
+      "language": "en",
+      "translated_lang": "en",
+      "text_original": "I visited Yura Clinics to learn more about hair PRP and hair restoration treatments. The staff was welcoming, and the consultation helped me understand the available options and expected treatment process. A nice aesthetic and women's wellness clinic in Islamabad with a friendly environment.",
+      "text_translated": "",
+      "reply_text_original": "",
+      "reply_language": "en",
+      "reply_posted_at_unix_micros": 0,
+      "reply_updated_at_unix_micros": 0,
+      "published_at": "2025-12-11T12:00:00Z"
+    }
+  ],
+  "user_reviews_extended": null,
+  "emails": null,
+  "site_kind": "none"
+}
